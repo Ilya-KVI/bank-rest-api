@@ -1,0 +1,18 @@
+databaseChangeLog:
+  - include:
+      file: db/migration/001-create-user-table.yaml
+
+  - include:
+      file: db/migration/002-create-card-table.yaml
+
+  - include:
+      file: db/migration/003-create-account-table.yaml
+
+  - include:
+      file: db/migration/004-add-currency-to-account.yaml
+
+  - include:
+      file: db/migration/005-create-transactions.yaml
+
+  - include:
+      file: db/migration/006-add-expiration-date.xml

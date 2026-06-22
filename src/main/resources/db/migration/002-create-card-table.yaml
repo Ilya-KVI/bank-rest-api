@@ -1,0 +1,37 @@
+databaseChangeLog:
+  - changeSet:
+      id: 2
+      author: ilya
+
+      changes:
+        - createTable:
+            tableName: card
+
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+
+              - column:
+                  name: number
+                  type: VARCHAR(255)
+
+              - column:
+                  name: expiry_date
+                  type: DATE
+
+              - column:
+                  name: status
+                  type: VARCHAR(50)
+
+              - column:
+                  name: balance
+                  type: DECIMAL(19,2)
+
+              - column:
+                  name: user_id
+                  type: BIGINT
